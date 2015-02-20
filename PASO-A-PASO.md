@@ -1,7 +1,7 @@
 como hacer debug en google CHROME
 
 * para activar rápidamente la consola o comúnmente llamada, la herramienta para el desarrollador, 
-  se deben ejecutar las teclas:  "Ctrl + Alt + i" seguidamente; al activarla se observan varias
+  se deben de presionar las teclas:  "Ctrl + Alt + i" seguidamente; al activarla se observan varias
   pestañas "Elements, NetWork, Sources... etc" en donde inicialmente nos focaliza en la solapa o 
   pestaña <Console>.
 

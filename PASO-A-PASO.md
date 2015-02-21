@@ -16,11 +16,13 @@ como hacer debug en google CHROME
   ![](http://imagizer.imageshack.us/v2/1024x768q90/661/7d1bMY.jpg)
 
 * Luego al tener localizado nuestro archivo JS, nos situamos sobre cualquier parte de nuestro codigo, 
-  por lo general,  sobre el metodo o funcion que se menciono anteriormente y presionamos un click sobre el numero de linea a evaluar,
-  una vez hecho esto las teclas Ctrl +F5, hacemos un refresh de la pagina, con lohttps://github.com/jivan0017/repoTest/wiki/PASO-A-PASOs comandos rapidos, en este 
+  por lo general,  sobre el metodo o funcion que se menciono anteriormente y presionamos un click sobre el numero         de linea a evaluar:
+
+![](http://imagizer.imageshack.us/v2/1024x768q90/540/2GJ8ZC.jpg)
+  una vez hecho esto las teclas Ctrl +F5, hacemos un refresh de la pagina, con los comandos rapidos, en este 
   momento la pagina no se cargara totalmente ya que hemos configurado un breakPoint sobre la linea
   indicada, por lo que para avanzar a la siguiente linea en forma vertical de arriba hacia abajo, basta
   con presionar la tecla F-10 sucesivamente para cuantas lineas queramos avanzar, se pueden visualizar 
   fácilmente sus valores:
 
-![](http://imagizer.imageshack.us/v2/1024x768q90/540/2GJ8ZC.jpg)
+![](http://imagizer.imageshack.us/v2/1024x768q90/538/zALbpe.jpg)

@@ -12,3 +12,10 @@
 ![mostrar archivos ocultos y acceder a los directorios que alli se contienen](http://imagizer.imageshack.us/v2/1024x768q90/537/xjV0w5.jpg)
 
 Ups! el error al final de la imagen es al parecer alguien que no es compatible con comandos basados en UNIX..¿? :package: cuento hasta cinco,  pongo esta cara :) y prosigo mientras tanto en Win :dancer: 
+
+
+***
+
+## COMANDOS PARA VISUALIZAR ARCHIVOS EN CARPETAS, USO DEL -LS-  -MD-  -CD-
+
+![Comandos de acceso y edicion](http://imagizer.imageshack.us/v2/1024x768q90/538/NgOatZ.jpg)

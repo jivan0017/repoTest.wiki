@@ -12,18 +12,19 @@ Lo que realmente me motivó a escribir este apartado teniendo en cuenta de que e
     calma, al haber instalado muy juiciosos GIT para desktop ya me aparecerá el SHELL para ejecutar los comandos
     GIT.
 
+***
 ![Consola GIT - for Windows](http://imagizer.imageshack.us/v2/1024x768q90/540/itZN7d.jpg)
-
+***
 * ) SSH (Security Shell): todo estaba en armonia hasta que me dio por conectarme via SSH a mi repositorio central
     de GITHUB, y paso algo lo cual hizo que entendiera aun mas la INMINENTE migracion de S.O (Sistema Operativo)         :P  ,  por ahora, hablando de Windows eight, hay que hacer una descarga extra, al menos descarga en terminos generales porque segun lo aprendido hasta el momento, se habla de clonar un repositorio remoto de la central GITHUB - asociada a nuestra cuenta, --por ahora se omite el paso de registro pero lo incluiré como una memoria extra-- . 
 
 * ) tendremos entonces desde nuestra cuenta GITHUB, ubicados en nuestro navegador, buscamos esto: "msysgit" sencillamente una vez rastreado presionamos FORK para traerlo hasta nuestro repositorio central GITHUB y poder asi aplicar unos comandos para CLONARLO a nuestro PC - LOCAL - ##DEPLOYMENT - AREA##
-
+***
 ![obteniendo una copia del proyecto externo hasta nuestro repositorio](http://imagizer.imageshack.us/v2/1024x768q90/908/WRXGYE.jpg)
-
+***
 Luego, tras hacer un poco de MEMORIA, recorde que el profesor indico claramente que si queremos hacer uso del comando CLONE, tendremos primero que conectarnos a dicho repositorio, "COMANDO REMOTE", asi es, buscar nuevamente
 en mis apuntes aquellos y revisar los comandos git remote add origin URL, git clone URL PERO, antes de ejecutar esos comandos, hay que inicializar como paso INICIAL la carpeta desde la que nos encontramos e indica claramente la consola de GIT - WINDOWS, INICIALIZAR:  git  +  ENTER  ,  para comodidad de lectura de los comandos decidí utilizar el famoso: "//" y el texto delante de ese doble caracter barra no tiene repercusión alguna en la ejecucion de comandos GIT, es solo para contextualizar el foco de lo que se está trabajando:
-
+***
 ```java
 // este comando inicializa un repositorio
 git init
@@ -61,5 +62,6 @@ ssh-keygen
 ```
 
 memoria del comando: 
-
+***
 ![comando para generar llaves SSH](http://imagizer.imageshack.us/v2/1024x768q90/661/pdrkhX.jpg)
+***

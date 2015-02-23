@@ -12,7 +12,7 @@ Lo que realmente me motivó a escribir este apartado teniendo en cuenta de que e
     calma, al haber instalado muy juiciosos GIT para desktop ya me aparecerá el SHELL para ejecutar los comandos
     GIT.
 
-![Consola GIT - for Windows](https://imageshack.com/i/ipy0jGarp)
+![Consola GIT - for Windows](http://imagizer.imageshack.us/v2/1024x768q90/540/itZN7d.jpg)
 
 * ) SSH (Security Shell): todo estaba en armonia hasta que me dio por conectarme via SSH a mi repositorio central
     de GITHUB, y paso algo lo cual hizo que entendiera aun mas la INMINENTE migracion de S.O (Sistema Operativo)         :P  ,  por ahora, hablando de Windows eight, hay que hacer una descarga extra, al menos descarga en terminos generales porque segun lo aprendido hasta el momento, se habla de clonar un repositorio remoto de la central GITHUB - asociada a nuestra cuenta, --por ahora se omite el paso de registro pero lo incluiré como una memoria extra-- . 
@@ -63,4 +63,3 @@ ssh-keygen
 memoria del comando: 
 
 ![comando para generar llaves SSH](http://imagizer.imageshack.us/v2/1024x768q90/661/pdrkhX.jpg)
-

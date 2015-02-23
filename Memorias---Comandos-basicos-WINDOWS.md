@@ -6,4 +6,7 @@
 ***
 > Lo anterior, demuestra que podemos ver el contenido de los archivos contenidos localmente en carpetas
 
+***
+> Algo muy interesante es poder acceder a las carpetas ocultas de windows a traves de la consola, esto se logra de la siguiente manera:
 
+![mostrar archivos ocultos y acceder a los directorios que alli se contienen](http://imagizer.imageshack.us/v2/1024x768q90/537/xjV0w5.jpg)

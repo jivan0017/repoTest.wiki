@@ -5,7 +5,18 @@
 Lo que realmente me motivó a escribir este apartado teniendo en cuenta de que es un área para la documentación de proyectos en GITHUB, es precisamente enfocar un objetivo y una vez planificado en términos generales, ir aplicando una serie de comandos GIT que a decir verdad, a través del ensayo y el error supe realmente para que se utilizan. MEMORIAS DE UN APRENDIZ DE GIT recopila esa experiencia a través de ejemplos reales para ir adquiriendo conocimiento y experiencia en git (USO PRACTICO DE LOS COMANDOS).
 
 
-* ) CREACION / ACTUALIZACION DE USUARIOS DEL SISTEMA?  *_*  recuerdo que lo hice, como es que era? un problema
+* ) CREACION / ACTUALIZACION DE USUARIOS DEL SISTEMA?  *_*  recuerdo que lo hice, como es que era? 
+
+***
+```java
+//aqui editamos o sobre escribimos el usuario existente
+git config --global user.name "miOtroUserAeditar"
+
+//de igual manera, se edita o sobre escribe el correo registrado:
+git config --global user.email "nuevoCorreo@dominio"
+```
+***
+un problema
     muy tipico, recordaba sacando mis apuntes tratando de encontrar ese dato... el problema era que lo había 
     escrito por ahi.. entre tantas hojas :(   , pero recorde, :) de parte de nuestro querido profesor que bien
     dijo en sus clases como actualizar este dato desde la consola,  POWER SHELL??? y si soy usuario WINDOWS?? 

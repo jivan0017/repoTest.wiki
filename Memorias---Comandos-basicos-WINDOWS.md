@@ -18,5 +18,8 @@ Ups! el error al final de la imagen es al parecer alguien que no es compatible c
 
 ## COMANDOS PARA VISUALIZAR ARCHIVOS EN CARPETAS, USO DEL -LS-  -MD-  -CD-
 
+* )  El comando -echo- sirve para crear cualquier archivo, por tanto, hay que especificar su extension con poner los caracteres: ->>-  seguido de ello, el nombre de la extension, como se muestra a ojo en la siguiente imagen:
+
+* )  El comando -ls-  pensaba que en WIN no era posible pero es así.
 ![Comandos de acceso y edicion](http://imagizer.imageshack.us/v2/1024x768q90/538/FtgY0r.jpg)
 

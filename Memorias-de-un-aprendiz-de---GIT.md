@@ -18,7 +18,7 @@ Lo que realmente me motivó a escribir este apartado teniendo en cuenta de que e
 Luego, tras hacer un poco de MEMORIA, recorde que el profesor indico claramente que si queremos hacer uso del comando CLONE, tendremos primero que conectarnos a dicho repositorio, "COMANDO REMOTE", asi es, buscar nuevamente
 en mis apuntes aquellos y revisar los comandos git remote add origin URL, git clone URL PERO, antes de ejecutar esos comandos, hay que inicializar como paso INICIAL la carpeta desde la que nos encontramos e indica claramente la consola de GIT - WINDOWS, INICIALIZAR:   git init + ENTER
 
-´´´java
+'''java
 public class TestMain {
 
 public static void main (String[] args ) {
@@ -27,7 +27,7 @@ public static void main (String[] args ) {
 
 }
 
-´´´
+'''
 
 ***
 

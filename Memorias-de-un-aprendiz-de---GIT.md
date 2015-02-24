@@ -19,7 +19,7 @@ public Menu Principal
 *_*  recuerdo que lo hice, como es que era?
 ***
 ```java
-//aqui editamos o sobre escribimos el usuario existente
+//aqui editamos o sobreEscribimos el usuario existente
 git config --global user.name "miOtroUserAeditar"
 
 //de igual manera, se edita o sobre escribe el correo registrado:

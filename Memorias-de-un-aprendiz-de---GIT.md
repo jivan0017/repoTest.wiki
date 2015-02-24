@@ -63,6 +63,17 @@ git clone https://github.com/[TU_USUARIO]/msysgit
 ![comandos en accion](http://imagizer.imageshack.us/v2/1024x768q90/537/dF4P38.jpg)
 ***
 
+
+***
+COMANDOS PARA DESPLAZARSE ENTRE DISTINTAS RAMAS, CREAR UNA RAMA -pre-prodBranch- para finalmente ir copiando
+a estas ramas o BRANCHES el contenido de la rama maestra CENTRAL local - master -
+
+```java
+// basta con poner git checkout [nombre de la rama ] + command Enter
+git checkout master
+```
+***
+
 # Generando una llave SSH #
 Ahora bien, para generar una llave publica y privada (SOLO NOSOTROS LA DEBEMOS DE TENER, Y EN CUYO CASO NO TIENE EXTENSION -PRIV- como si lo tiene la llave publica, ej: "MiLlavePublica.pub", bueno en fin, lo interesante aca era poder generar eso con un comando, como?:
 

@@ -1,7 +1,7 @@
 ***
 Memorias \  Comandos basicos WINDOWS
 
-### regresar al menu principal de las memorias de GIT [memorias](Memorias de un aprendiz de GIT)
+### regresar al menu principal de las memorias de GIT [memorias](Memorias de un aprendiz de   GIT)
 ***
 # COMANDOS BASICOS 
 ![Comandos [ dir - cat ]](http://imagizer.imageshack.us/v2/1024x768q90/909/FR4XTc.jpg)

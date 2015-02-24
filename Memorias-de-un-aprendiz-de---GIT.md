@@ -5,12 +5,11 @@
 >Lo que realmente me motivó a escribir este apartado teniendo en cuenta de que es un área para la documentación de proyectos en GITHUB, es precisamente enfocar un objetivo y una vez planificado en términos generales, ir aplicando una serie de comandos GIT que a decir verdad, a través del ensayo y el error supe realmente para que se utilizan. MEMORIAS DE UN APRENDIZ DE GIT recopila esa experiencia a través de ejemplos reales para ir adquiriendo conocimiento y experiencia en git (USO PRACTICO DE LOS COMANDOS).
 
 ***
-***
 
 ```java
 public Menu Principal
 ```
-
+***
 * ) COMANDOS BASICOS WINDOWS  :8ball  [Comandos basicos de WINDOWS](comandos_Basicos)
 * )  AUTOMATIZAR COMANDOS BASICOS - GIT [Automatizacion Commands](Automatizacion Comandos   GIT)
 * ) Branches - Ramas  [visualizacion de branches en consola](Branches-Ramas)

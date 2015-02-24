@@ -6,7 +6,7 @@
 
 
 
-* ) COMANDOS BASICOS WINDOWS  :8ball  [](wiki/)
+* ) COMANDOS BASICOS WINDOWS  :8ball  [](wiki/comandos_Basicos)
 * )  AUTOMATIZAR COMANDOS BASICOS - GIT [](wiki/)
 * ) CREACION / ACTUALIZACION DE USUARIOS DEL SISTEMA?  *_*  recuerdo que lo hice, como es que era? 
 

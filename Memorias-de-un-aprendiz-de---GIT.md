@@ -6,7 +6,7 @@
 
 
 
-* ) COMANDOS BASICOS WINDOWS  :8ball:  [comandos windows](https://github.com/jivan0017/repoTest/wiki/Memorias---Comandos-basicos-WINDOWS)
+* ) COMANDOS BASICOS WINDOWS  :8ball:  ![comandos Windows](https://github.com/jivan0017/repoTest.wiki.git)
 * )  AUTOMATIZAR COMANDOS BASICOS - GIT:  [comandos windows](https://github.com/jivan0017/repoTest/wiki/Memorias---Automatizacion-Comandos-GIT)
 * ) CREACION / ACTUALIZACION DE USUARIOS DEL SISTEMA?  *_*  recuerdo que lo hice, como es que era? 
 

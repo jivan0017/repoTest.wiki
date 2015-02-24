@@ -1,5 +1,12 @@
 # BRANCHES
 ***
+
+* las RAMAS en GIT se crean facilmente, son utiles pero exige que sean muy bien administradas por quien las crea, es importante definir un nombre descriptivo a tal objetivo, ej:  "branch-pre-produccion",  "branchTestingGroup", etc
+```java
+  git branch "nombreRama"
+```
+
+
 [Volver al menu principal ](Memorias de un aprendiz de   GIT)
 ***
 

@@ -72,6 +72,8 @@ a estas ramas o BRANCHES el contenido de la rama maestra CENTRAL local - master 
 // basta con poner git checkout [nombre de la rama ] + command Enter
 git checkout master
 ```
+![comandos BRANCH](http://imagizer.imageshack.us/v2/1024x768q90/537/k14Zkn.jpg)
+
 ***
 
 # Generando una llave SSH #

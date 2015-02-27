@@ -9,9 +9,9 @@
 
 
 ***
-##Imagen que ilustra  la creacion de un branch:
+##Imagen que ilustra la visualizacion de la rama actual:
 ![ver definicion de las ramas remotas](http://imagizer.imageshack.us/v2/1024x768q90/908/B6UEPq.jpg)
-### Imagen 01. Crear ramas.
+### Imagen 01. visualizacon de ramas (BRANCH).
 
 ***
 * ) Para ingresar a la RAMA creada previamente, basta con colocar:

@@ -20,3 +20,16 @@
    // accediendo a la RAMA
   git checkout nombreRama
 ```
+
+
+***
+#VISUALIZAR DETALLES SOBRE CONEXIONES REMOTAS
+* ) bastaria entonces ejecutar el siguiente comando para ver una descripcion de que repositorio remoto
+    tendremos conectado 
+
+
+```java
+// comando para mostrar los detalles de la conexion
+git remote show origin
+```
+

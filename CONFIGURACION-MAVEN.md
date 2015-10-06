@@ -14,9 +14,15 @@
 ***
 
 3 ). Luego según convenciones para la creación de variables de entorno para maven según fuentes de youtube se crean par variables de entorno DEL SISTEMA, es muy importante destacar esto ultimo ya que en la primera parte de la ventana esta la opción para crear variables de entorno a nivel de usuario, la primer variable que nos creamos será "M2_HOME" la cual tendría como valor la ruta donde colocamos la carpeta de maven descomprimida:
+
+
 ![variable de entorno del sistema #1](http://s19.postimg.org/3lsdmi3o3/variable_Entorno1.png)
 
- Una vez hallan creado "M2_HOME", se crean otra variable del sistema la cual apuntara a la anterior, y ésta si contendría en su path, la tipica carpeta: "BIN" , quedando de ésta manera:
+
+***
+
+
+ Después de haber creado "M2_HOME", se crean otra variable del sistema la cual apuntara a la anterior, y ésta si contendría en su path, la tipica carpeta: "BIN" , quedando de ésta manera:
 
 ![variable de entorno de sistema #2](http://s19.postimg.org/wcp7ck9hv/variable_Entorno2.png)
 

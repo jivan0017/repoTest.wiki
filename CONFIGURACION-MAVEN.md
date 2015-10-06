@@ -1,7 +1,7 @@
 **DESCARGAR E INSTALAR MAVEN 3.3.3 EN WINDOWS 8**
 
 
-* Saludo compañeros! pronto tendré un espacio más cómodo para compartir mis aportes, por ahora les comentare como instalar y configurar adecuadamente MAVEN en sus PCS cuyo sistema operativo sea ese, si me refiero al problemático WINDOWS 8:
+* Saludo compañeros! pronto tendré un espacio más cómodo y _PRO_ para compartir mis aportes, por ahora les comentare como instalar y configurar adecuadamente MAVEN en sus PCS cuyo sistema operativo sea ese, si me refiero al problemático WINDOWS 8:
 
 1 ). Se dirigen a la pagina oficial de maven: [página de descarga de maven](https://maven.apache.org/download.cgi) bajan un poco el Scroll y seleccional preferiblemente el archivo comprimido en formato ZIP.
 ![SELECCIONAR EL PAQUETE A DESCARGAR](http://s19.postimg.org/59mxnes5v/maven1.png)

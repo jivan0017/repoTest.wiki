@@ -17,6 +17,8 @@
 
 ![variable de entorno de sistema #2](http://s19.postimg.org/wcp7ck9hv/variable_Entorno2.png)
 
+
+
 4. Una vez creadas, dan aceptar, aceptar, muy importante! que no den cancelar por error o por querer cerrar las ventanas de fondo. Hecho ésto ahora solo queda comprobar que efectivamente tenemos instalado y apuntando a la ruta previamente configurada, para lo cual solo basta con pulsar los comandos del teclado: [ **Ctrl + X ** y luego solo presionan una vez mas la tecla: ** a ** ]  => éste atajo rapido para windows nos abrira automaticamente la consola en modo administrador, y tan solo escriben:  ** mvn -version ** y deberia salir la version correspondiente, en éste caso la ultima, saludos :)
 
 ![COMPROBAR EN CONSOLA](http://s19.postimg.org/3x9tz9k43/maven_Console1.png)
